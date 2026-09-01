@@ -5,12 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Projects | Personal Portfolio</title>
-
-    <meta name="description"
-        content="Projects developed as part of a personal portfolio.">
-
-    <meta name="author" content="Portfolio">
+    <title>Projects | Suguna P</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -20,94 +15,77 @@
     <header>
         <div class="container">
 
-            <h1>Personal Portfolio</h1>
+            <h1>SUGUNA P</h1>
 
             <nav aria-label="Main Navigation">
                 <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="about.html">About</a>
-                    </li>
-
-                    <li>
-                        <a href="skills.html">Skills</a>
-                    </li>
-
-                    <li>
-                        <a href="projects.html" aria-current="page">Projects</a>
-                    </li>
-
-                    <li>
-                        <a href="contact.html">Contact</a>
-                    </li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+
+            <button id="theme-toggle">🌙 Dark Mode</button>
 
         </div>
     </header>
 
     <main>
 
-        <section class="projects" aria-labelledby="projects-title">
-
+        <section>
             <div class="container">
 
-                <h2 id="projects-title">My Projects</h2>
+                <h2>My Projects</h2>
 
-                <article class="project-card">
+                <div class="projects">
 
-                    <h3>MindEase</h3>
+                    <article class="project-card">
 
-                    <p>
-                        Development of a Digital Mental Health and
-                        Psychological Support System for Students in
-                        Higher Education.
-                    </p>
+                        <h3>MindEase</h3>
 
-                    <p>
-                        MindEase is a group project developed as a
-                        digital application to provide students with
-                        accessible mental health and psychological
-                        support resources.
-                    </p>
+                        <p>
+                            Development of a digital mental health and
+                            psychological support system for students in
+                            higher education.
+                        </p>
 
-                    <p>
-                        The project focuses on creating a simple,
-                        user-friendly and accessible platform that
-                        can help students find useful mental health
-                        support and resources.
-                    </p>
+                        <br>
 
-                    <p>
-                        <strong>Project Type:</strong> Group Project
-                    </p>
+                        <p>
+                            MindEase is a student-focused application designed
+                            to provide psychological support, mental wellness
+                            resources and helpful guidance in a simple and
+                            accessible way.
+                        </p>
 
-                    <p>
-                        <strong>Project Name:</strong> MindEase
-                    </p>
+                    </article>
 
-                </article>
+                </div>
 
             </div>
-
         </section>
 
     </main>
 
     <footer>
-
-        <div class="container">
-
-            <p>
-                &copy; 2026 Personal Portfolio. All rights reserved.
-            </p>
-
-        </div>
-
+        <p>&copy; 2026 Suguna P. All Rights Reserved.</p>
     </footer>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        themeToggle.addEventListener("click", function () {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                themeToggle.textContent = "☀️ Light Mode";
+            } else {
+                themeToggle.textContent = "🌙 Dark Mode";
+            }
+        });
+    </script>
 
 </body>
 

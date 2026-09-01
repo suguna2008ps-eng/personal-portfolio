@@ -5,10 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About | Personal Portfolio</title>
-
-    <meta name="description"
-        content="Learn more about the portfolio, education, interests and goals.">
+    <title>About | Suguna P</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -18,62 +15,66 @@
     <header>
         <div class="container">
 
-            <h1>Personal Portfolio</h1>
+            <h1>SUGUNA P</h1>
 
             <nav aria-label="Main Navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" aria-current="page">About</a></li>
+                    <li><a href="about.html">About</a></li>
                     <li><a href="skills.html">Skills</a></li>
                     <li><a href="projects.html">Projects</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
 
+            <button id="theme-toggle">🌙 Dark Mode</button>
+
         </div>
     </header>
 
     <main>
-
-        <section aria-labelledby="about-title">
-
+        <section>
             <div class="container">
 
-                <h2 id="about-title">About Me</h2>
+                <h2>About Me</h2>
 
-<p>
-    I am SUGUNA P, a student from Rathinam Technical Campus
-    with an interest in web development and programming.
-</p>
+                <div class="about-content">
 
-<p>
-    I am currently developing my skills in HTML, CSS and Python.
-    I enjoy learning new technologies and building simple
-    practical projects.
-</p>
+                    <p>
+                        Hello! I am Suguna P, a passionate student interested
+                        in web development, programming and modern technology.
+                    </p>
 
-<h3>My Goal</h3>
+                    <br>
 
-<p>
-    My goal is to improve my technical skills and gain practical
-    experience through internships and real-world projects.
-</p>
+                    <p>
+                        I enjoy learning new technologies and developing
+                        useful applications that can solve real-world problems.
+                    </p>
+
+                </div>
 
             </div>
-
         </section>
-
     </main>
 
     <footer>
-
-        <div class="container">
-
-            <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
-
-        </div>
-
+        <p>&copy; 2026 Suguna P. All Rights Reserved.</p>
     </footer>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        themeToggle.addEventListener("click", function () {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                themeToggle.textContent = "☀️ Light Mode";
+            } else {
+                themeToggle.textContent = "🌙 Dark Mode";
+            }
+        });
+    </script>
 
 </body>
 

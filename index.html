@@ -5,12 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Personal Portfolio</title>
+    <title>Suguna P | Personal Portfolio</title>
 
     <meta name="description"
-        content="A personal portfolio website showcasing skills, projects and web development interests.">
+        content="Personal portfolio of Suguna P showcasing skills, projects and contact information.">
 
-    <meta name="author" content="Portfolio">
+    <meta name="author" content="Suguna P">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -20,65 +20,46 @@
     <header>
         <div class="container">
 
-            <h1>Personal Portfolio</h1>
+            <h1>SUGUNA P</h1>
 
             <nav aria-label="Main Navigation">
                 <ul>
-                    <li>
-                        <a href="index.html" aria-current="page">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="about.html">About</a>
-                    </li>
-
-                    <li>
-                        <a href="skills.html">Skills</a>
-                    </li>
-
-                    <li>
-                        <a href="projects.html">Projects</a>
-                    </li>
-
-                    <li>
-                        <a href="contact.html">Contact</a>
-                    </li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+
+            <button id="theme-toggle">🌙 Dark Mode</button>
 
         </div>
     </header>
 
     <main>
 
-        <section class="hero" aria-labelledby="hero-title">
-
+        <section class="hero">
             <div class="container">
 
-                <h2 id="hero-title">
-                    Welcome to My Portfolio
-                </h2>
+                <h2>Welcome to My Portfolio</h2>
 
                 <p>
-                    I am a passionate student interested in
-                    web development and technology.
+                    I am a passionate student interested in web development
+                    and technology.
                 </p>
 
-                <a class="button" href="projects.html">
+                <a href="projects.html" class="btn">
                     View My Projects
                 </a>
 
             </div>
-
         </section>
 
-        <section aria-labelledby="welcome-title">
-
+        <section>
             <div class="container">
 
-                <h2 id="welcome-title">
-                    Explore My Work
-                </h2>
+                <h2>Explore My Work</h2>
 
                 <p>
                     This website showcases my skills, projects,
@@ -86,20 +67,29 @@
                 </p>
 
             </div>
-
         </section>
 
     </main>
 
     <footer>
-
-        <div class="container">
-
-            <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
-
-        </div>
-
+        <p>&copy; 2026 Suguna P. All Rights Reserved.</p>
     </footer>
+
+    <script>
+        const themeToggle = document.getElementById("theme-toggle");
+
+        themeToggle.addEventListener("click", function () {
+
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                themeToggle.textContent = "☀️ Light Mode";
+            } else {
+                themeToggle.textContent = "🌙 Dark Mode";
+            }
+
+        });
+    </script>
 
 </body>
 
